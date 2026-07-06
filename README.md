@@ -3,8 +3,11 @@ Projeto desenvolvido para a disciplina de Sistemas Operacionais (SO) do IFRS - C
 
 # Tecnologias utilizadas
 Java: linguagem principal para implementação da lógica
+
 Java Swing: construção da interface gráfica
+
 POO: aplicação de conceitos de programação orientada a objetos
+
 Arquitetura MVC: organização do código em camadas (Model, View, Controller)
 
 # Objetivo
@@ -16,5 +19,7 @@ O desenvolvimento do código está registrado no repositório da turma de ADS (A
 
 # Como executar
 Clone este repositório
+
 Compile o projeto em sua IDE de preferência (ex: IntelliJ, Eclipse)
+
 Execute a aplicação e explore os comandos simulados
